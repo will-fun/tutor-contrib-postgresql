@@ -9,7 +9,7 @@ Installation
 
 .. code-block:: bash
 
-    pip install git+https://github.com/qasimgulzar/tutor-contrib-postgresql
+    pip install git+https://github.com/will-fun/tutor-contrib-postgresql.git@release/ulmo
 
 Usage
 *****
